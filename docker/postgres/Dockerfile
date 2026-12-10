@@ -1,4 +1,4 @@
-FROM postgres:18-bookworm
+FROM postgres:19-bookworm
 
 COPY ./docker/postgres/maintenance /usr/local/bin/maintenance
 RUN chmod +x /usr/local/bin/maintenance/*
